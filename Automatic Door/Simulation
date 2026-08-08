@@ -1,0 +1,12 @@
+Time=0  | RESET=1 | SENSOR=0 | OPEN=0 | CLOSED=1
+Time=10 | RESET=0 | SENSOR=0 | OPEN=0 | CLOSED=1
+Time=20 | RESET=0 | SENSOR=1 | OPEN=0 | CLOSED=1
+Time=25 | RESET=0 | SENSOR=1 | OPEN=1 | CLOSED=0
+Time=40 | RESET=0 | SENSOR=1 | OPEN=1 | CLOSED=0
+Time=60 | RESET=0 | SENSOR=0 | OPEN=1 | CLOSED=0
+Time=65 | RESET=0 | SENSOR=0 | OPEN=0 | CLOSED=1
+Time=70 | RESET=0 | SENSOR=0 | OPEN=0 | CLOSED=1
+
+================================
+Automatic Door Simulation Done
+================================
